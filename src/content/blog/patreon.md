@@ -1,8 +1,9 @@
 ---
 title: 'You can now support me on Patreon!'
 description: 'Learn what you get from my Patreon Community.'
-pubDate: 'Apr 24 2026'
+pubDate: 'Jul 24 2026'
 heroImage: '../../assets/patreon.png'
+draft: true
 ---
 
 Hey everyone!

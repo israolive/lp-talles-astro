@@ -24,8 +24,8 @@ import AudioLinesIcon from '@lucide/astro/icons/audio-lines';
 import tallesHeroSvg from '../assets/tcbrand.svg';
 
 import tallesPic from '../assets/talles.webp';
-import tallesProduction from '../assets/production.png';
-import tallesMnm from '../assets/mnm.png';
+import tallesProduction from '../assets/producer.png';
+import tallesMnm from '../assets/production.png';
 import tallesVocals from '../assets/vocals.png';
 import coverSong1 from '../assets/same-mistake.png'
 import coverSong2 from '../assets/fate-of-ophelia.png'
@@ -42,7 +42,7 @@ const bars = Array.from({ length: numBars }).map((_, i) => {
     return {
         randomDelay: Math.random() * -3,
         duration: 1.5 + Math.random() * 1.5,
-        staggerDelay: i * 0.04,
+        staggerDelay: i * 0.015,
         initialScale,
         maxScale
     };
@@ -178,7 +178,7 @@ const bars = Array.from({ length: numBars }).map((_, i) => {
 
 					// --- PHASE TIMERS ---
 
-					// 1. FLASH (500ms)
+					// 1. FLASH
 					setTimeout(() => {
 						// Lights
 						threeContainer.classList.replace('opacity-0', 'opacity-100');
@@ -192,7 +192,7 @@ const bars = Array.from({ length: numBars }).map((_, i) => {
 						heroLogo.classList.add('duration-[1500ms]', 'ease-out');
 					}, 500);
 
-					// 2. STEADY (1000ms)
+					// 2. STEADY
 					setTimeout(() => {
 						// Settle Lights
 						threeContainer.classList.replace('brightness-[1.5]', 'brightness-100');
@@ -202,16 +202,16 @@ const bars = Array.from({ length: numBars }).map((_, i) => {
 						// Settle Logo
 						heroLogo.classList.replace('brightness-[1.5]', 'brightness-100');
 						heroLogo.classList.replace('scale-[1.01]', 'scale-100');
-					}, 1000);
+					}, 750);
 
-					// 3. WAVE_IN (1250ms)
+					// 3. WAVE_IN
 					setTimeout(() => {
 						waveBars.forEach(bar => {
 							bar.classList.replace('opacity-0', 'opacity-100');
 						});
-					}, 1250);
+					}, 800);
 
-					// 4. PLAY (2500ms)
+					// 4. PLAY
 					setTimeout(() => {
 						// Start Waveform
 						waveBars.forEach(bar => {
@@ -229,7 +229,7 @@ const bars = Array.from({ length: numBars }).map((_, i) => {
 						});
 
 						heroLogo.classList.replace('duration-[1500ms]', 'duration-[200ms]');
-					}, 2500);
+					}, 1250);
 
 					// --- THREE.JS INITIALIZATION ---
 					const initThree = () => {
@@ -419,14 +419,14 @@ const bars = Array.from({ length: numBars }).map((_, i) => {
 
 					<div class="relative gap-12 lg:gap-8 grid lg:grid-cols-3 mx-auto pb-12 max-w-7xl">
 						<div class="z-10 flex flex-col lg:justify-between gap-12 lg:gap-0 order-2 lg:order-1 col-span-3 lg:col-span-2">
-							<p class="font-medium md:text-[2.75rem] text-4xl tracking-wide">
-								I don't chase trends. I chase <span class="text-red-500 italic">the song</span> that a listener won't skip — the one that makes them sit still for three minutes.
+							<p class="font-medium md:text-[2.25rem] text-3xl text-balance tracking-wide">
+								I've spent more than 10 years helping artists <span class="text-red-500 italic">turn ideas into songs</span> that sound professional, authentic and ready for release.
 							</p>
 
 							<span>
 								<div class="bg-red-500 rounded w-12 h-0.5"></div>
 								<p class="mt-6 lg:max-w-xl font-light text-zinc-400 text-xl">
-									I started out stacking raw guitar tracks into a cracked DAW. Over a decade later, the studio is bigger and the mixes hit harder, but the question hasn't changed: does this track earn its length?
+									Based in Curitiba, Brazil, I work across rock, acoustic, cinematic and modern music productions, offering music production, mixing, mastering and vocal recording services. Whether you're starting with a rough demo or finishing a nearly completed track, my goal is always the same: create music that connects emotionally and stands up to repeated listening.
 								</p>
 							</span>
 
@@ -786,6 +786,17 @@ const bars = Array.from({ length: numBars }).map((_, i) => {
 					<WhatsappMessageButton label="START A PROJECT" />
 					<a href={CONTACT_EMAIL_LINK} class="hover:brightness-110 font-medium text-zinc-500 text-sm decoration-zinc-500 underline uppercase tracking-wide hover:cursor-pointer">
 						{CONTACT_EMAIL}
+					</a>
+					<a 
+						href={SOCIAL_INSTAGRAM} 
+						target="_blank"
+						rel="noopener noreferrer"
+						class="inline-flex items-center gap-2 hover:brightness-110 rounded-4xl text-zinc-500 hover:scale-102 transition-all duration-200 hover:cursor-pointer"
+						>
+						<svg class="w-6 h-6" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+							<title>Hit me with a DM on Instagram!</title>
+							<path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/>
+						</svg>
 					</a>
 				</div>
 			</section>

@@ -15,8 +15,10 @@ export const SOCIAL_FIVERR = 'https://www.fiverr.com/tallestc2001';
 export const SPOTIFY_EMBED = 'https://open.spotify.com/embed/artist/77SAbQybNSZmuluK93v8AO?utm_source=generator&theme=0';
 
 export const CONTACT_WHATSAPP = 'https://wa.me/5541998027818';
-export const CONTACT_EMAIL = 'studio@tallescattarin.com';
+// export const CONTACT_EMAIL = 'studio@tallescattarin.com';
+export const CONTACT_EMAIL = 'talles_cattarin@hotmail.com';
 export const CONTACT_EMAIL_LINK = `mailto:${CONTACT_EMAIL}`;
 
-export const DONATION_PATREON = 'https://www.patreon.com/cw/tallescattarin';
+export const DONATION_KOFI = 'https://ko-fi.com/tallescattarin';
 export const DONATION_PAYPAL = 'https://www.paypal.com/donate/?hosted_button_id=7N38B2WJJ9WHC';
+export const DONATION_PATREON = 'https://www.patreon.com/cw/tallescattarin';
